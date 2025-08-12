@@ -139,5 +139,3 @@ This project is open-source and free to use.
 ---
 
 If you need help or want to add features, feel free to reach out!
-
-```
